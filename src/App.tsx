@@ -1,8 +1,10 @@
+import { Header } from './components/Header'
+
 function App() {
 
   return (
     <>
-    <p className="">Welcome to the App!</p>
+      <Header />
     </>
   )
 }
